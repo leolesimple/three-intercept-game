@@ -27,3 +27,11 @@ Modèles récupérés sur [Poly Pizza](https://poly.pizza), sous licence [Creati
 | `thumb-drive.glb` | Thumb drive | Poly by Google | https://poly.pizza/m/8DhBCSmGQ2I |
 
 Les modèles sont utilisés tels quels, sans modification (format GLB téléchargé depuis le site).
+
+## Crédits des textures
+
+Textures issues de [ambientCG](https://ambientcg.com), licence [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (crédit facultatif). Fichiers dans `static/textures/`.
+
+| Fichiers | Source | Usage |
+|---|---|---|
+| `floor-color.jpg`, `floor-normal.jpg` | [Tiles040](https://ambientcg.com/a/Tiles040) (1K JPG, cartes couleur et normale OpenGL) | Sol de la salle |
