@@ -1,4 +1,4 @@
-# Three starter
+# Three Intercept Game
 
 ## Setup
 Use Node/Vite [Node.js](https://nodejs.org/en/download/).
